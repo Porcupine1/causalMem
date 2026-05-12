@@ -1,0 +1,8 @@
+model: gpt-5.4-mini
+use_llm: true
+retrieval_mode: verified_graph
+top_k: 5
+include_medium: true
+chunk_size: 800
+chunk_overlap: 80
+cache_path: .cache/causalmem/openai_cache.jsonl
